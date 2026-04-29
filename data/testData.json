@@ -1,0 +1,38 @@
+[
+  {
+    "name": "Test Case 1",
+    "app": "web",
+    "task": "Implement user authentication",
+    "tags": ["Feature", "High Priority"]
+  },
+  {
+    "name": "Test Case 2",
+    "app": "web",
+    "task": "Fix navigation bug",
+    "tags": ["Bug"]
+  },
+  {
+    "name": "Test Case 3",
+    "app": "web",
+    "task": "Design system updates",
+    "tags": ["Design"]
+  },
+  {
+    "name": "Test Case 4",
+    "app": "mobile",
+    "task": "Push notification system",
+    "tags": ["Feature"]
+  },
+  {
+    "name": "Test Case 5",
+    "app": "mobile",
+    "task": "Offline mode",
+    "tags": ["Feature", "High Priority"]
+  },
+  {
+    "name": "Test Case 6",
+    "app": "mobile",
+    "task": "App icon design",
+    "tags": ["Design"]
+  }
+]
